@@ -56,16 +56,16 @@
     <a name="circuit" val="clock_manager"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="downloadBoard" val="TERASIC_DE10LITE"/>
-    <a name="downloadFrequency" val="2500000.0"/>
+    <a name="downloadFrequency" val="1000000.0"/>
     <a name="simulationFrequency" val="2048000.0"/>
     <boardmap boardname="TERASIC_DE10LITE">
-      <mc/>
       <mc key="/blink" pmap="326_336_6"/>
+      <mc key="/real_clock" map="241,8"/>
       <mc key="/reset" map="575,243"/>
-      <mc key="/tick_100Hz" map="370,330"/>
-      <mc key="/tick_1Hz" map="443,330"/>
-      <mc key="/tick_2Hz" map="416,330"/>
-      <mc key="/tick_4Hz" map="393,330"/>
+      <mc key="/tick_100Hz" map="292,8"/>
+      <mc key="/tick_1Hz" map="254,8"/>
+      <mc key="/tick_2Hz" map="268,8"/>
+      <mc key="/tick_4Hz" map="280,8"/>
     </boardmap>
     <comp lib="0" loc="(1130,230)" name="Pin">
       <a name="appearance" val="NewPins"/>
@@ -97,10 +97,7 @@
       <a name="label" val="tick_4Hz"/>
       <a name="output" val="true"/>
     </comp>
-    <comp lib="0" loc="(150,150)" name="Pin">
-      <a name="appearance" val="NewPins"/>
-      <a name="label" val="clock"/>
-    </comp>
+    <comp lib="0" loc="(140,110)" name="Clock"/>
     <comp lib="0" loc="(150,180)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="label" val="reset"/>
@@ -110,6 +107,12 @@
     </comp>
     <comp lib="0" loc="(220,330)" name="Constant"/>
     <comp lib="0" loc="(220,350)" name="Constant"/>
+    <comp lib="0" loc="(590,150)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="real_clock"/>
+      <a name="output" val="true"/>
+    </comp>
     <comp lib="0" loc="(660,310)" name="Constant">
       <a name="value" val="0x0"/>
     </comp>
@@ -130,7 +133,7 @@
     </comp>
     <comp lib="4" loc="(240,280)" name="Counter">
       <a name="appearance" val="logisim_evolution"/>
-      <a name="max" val="0x28b0"/>
+      <a name="max" val="0x270f"/>
       <a name="width" val="14"/>
     </comp>
     <comp lib="4" loc="(680,280)" name="Counter">
@@ -148,8 +151,8 @@
       <a name="max" val="0x18"/>
       <a name="width" val="5"/>
     </comp>
-    <comp lib="8" loc="(339,258)" name="Text">
-      <a name="text" val="2.5M --&gt; 100Hz"/>
+    <comp lib="8" loc="(340,259)" name="Text">
+      <a name="text" val="1M --&gt; 100Hz"/>
     </comp>
     <comp lib="8" loc="(639,346)" name="Text">
       <a name="text" val="carry"/>
@@ -178,8 +181,9 @@
     <wire from="(1030,760)" to="(1030,840)"/>
     <wire from="(1030,760)" to="(1040,760)"/>
     <wire from="(1100,720)" to="(1130,720)"/>
-    <wire from="(150,150)" to="(160,150)"/>
+    <wire from="(140,110)" to="(160,110)"/>
     <wire from="(150,180)" to="(170,180)"/>
+    <wire from="(160,110)" to="(160,150)"/>
     <wire from="(160,150)" to="(160,360)"/>
     <wire from="(160,150)" to="(580,150)"/>
     <wire from="(160,360)" to="(240,360)"/>
@@ -189,10 +193,12 @@
     <wire from="(220,310)" to="(240,310)"/>
     <wire from="(220,330)" to="(240,330)"/>
     <wire from="(220,350)" to="(240,350)"/>
+    <wire from="(430,330)" to="(440,330)"/>
     <wire from="(440,230)" to="(440,330)"/>
     <wire from="(440,230)" to="(920,230)"/>
     <wire from="(440,330)" to="(610,330)"/>
     <wire from="(580,150)" to="(580,360)"/>
+    <wire from="(580,150)" to="(590,150)"/>
     <wire from="(580,360)" to="(580,680)"/>
     <wire from="(580,360)" to="(680,360)"/>
     <wire from="(580,680)" to="(580,840)"/>
