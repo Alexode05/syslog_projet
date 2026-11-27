@@ -18,14 +18,16 @@
   <lib desc="#BFH-Praktika" name="9"/>
   <lib desc="#Input/Output-Extra" name="10"/>
   <lib desc="#Soc" name="11"/>
-  <lib desc="file#alarm.circ" name="12"/>
-  <lib desc="file#countdown.circ" name="13"/>
-  <lib desc="file#horloge.circ" name="14"/>
+  <lib desc="file#display_manager.circ" name="12"/>
+  <lib desc="file#horloge.circ" name="13"/>
+  <lib desc="file#alarm.circ" name="14"/>
   <lib desc="file#clock_manager.circ" name="15"/>
-  <lib desc="file#display_manager.circ" name="16"/>
-  <lib desc="file#input_manager.circ" name="17"/>
-  <lib desc="file#stopwatch.circ" name="18"/>
+  <lib desc="file#input_manager.circ" name="16"/>
+  <lib desc="file#stopwatch.circ" name="17"/>
+  <lib desc="file#countdown.circ" name="18"/>
   <lib desc="file#FSM_main.circ" name="19"/>
+  <lib desc="file#Sound_Manager.circ" name="20"/>
+  <lib desc="file#Music_Manager.circ" name="21"/>
   <main name="main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -562,26 +564,26 @@
     <comp lib="1" loc="(300,990)" name="AND Gate">
       <a name="size" val="30"/>
     </comp>
-    <comp lib="12" loc="(1700,480)" name="Alarm">
-      <a name="label" val="Alarm_1"/>
+    <comp lib="12" loc="(2250,530)" name="display_manager">
+      <a name="label" val="display_manager_1"/>
     </comp>
-    <comp lib="13" loc="(1700,960)" name="countdown">
-      <a name="label" val="countdown_1"/>
-    </comp>
-    <comp lib="14" loc="(1440,290)" name="Horloge">
+    <comp lib="13" loc="(1440,290)" name="Horloge">
       <a name="label" val="Horloge_1"/>
+    </comp>
+    <comp lib="14" loc="(1700,480)" name="Alarm">
+      <a name="label" val="Alarm_1"/>
     </comp>
     <comp lib="15" loc="(400,580)" name="clock_manager">
       <a name="label" val="clock_manager_1"/>
     </comp>
-    <comp lib="16" loc="(2250,530)" name="display_manager">
-      <a name="label" val="display_manager_1"/>
-    </comp>
-    <comp lib="17" loc="(420,210)" name="input_manager">
+    <comp lib="16" loc="(420,210)" name="input_manager">
       <a name="label" val="input_manager_1"/>
     </comp>
-    <comp lib="18" loc="(1700,820)" name="stopwatch">
+    <comp lib="17" loc="(1700,820)" name="stopwatch">
       <a name="label" val="stopwatch_1"/>
+    </comp>
+    <comp lib="18" loc="(1700,960)" name="countdown">
+      <a name="label" val="countdown_1"/>
     </comp>
     <comp lib="19" loc="(890,210)" name="FSM_Main">
       <a name="label" val="FSM_Main_1"/>
@@ -673,6 +675,7 @@
     <wire from="(130,230)" to="(200,230)"/>
     <wire from="(1300,1190)" to="(1340,1190)"/>
     <wire from="(1310,1090)" to="(1310,1100)"/>
+    <wire from="(1330,1040)" to="(1340,1040)"/>
     <wire from="(1340,1040)" to="(1350,1040)"/>
     <wire from="(1340,1150)" to="(1340,1190)"/>
     <wire from="(1350,1030)" to="(1350,1040)"/>
