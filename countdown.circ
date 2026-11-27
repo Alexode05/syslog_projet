@@ -115,6 +115,10 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="Inc_Seconds"/>
     </comp>
+    <comp lib="0" loc="(310,640)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="alarm_ON"/>
+    </comp>
     <comp lib="2" loc="(2030,1050)" name="Multiplexer">
       <a name="width" val="5"/>
     </comp>
@@ -194,6 +198,9 @@
     <wire from="(300,490)" to="(750,490)"/>
     <wire from="(300,540)" to="(730,540)"/>
     <wire from="(300,600)" to="(710,600)"/>
+    <wire from="(310,640)" to="(690,640)"/>
+    <wire from="(690,640)" to="(690,720)"/>
+    <wire from="(690,720)" to="(1310,720)"/>
     <wire from="(710,1010)" to="(840,1010)"/>
     <wire from="(710,600)" to="(710,1010)"/>
     <wire from="(730,540)" to="(730,990)"/>
@@ -680,6 +687,10 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="Done"/>
     </comp>
+    <comp lib="0" loc="(330,680)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="alarm_ON"/>
+    </comp>
     <comp lib="1" loc="(1420,1020)" name="AND Gate">
       <a name="label" val="P"/>
     </comp>
@@ -700,7 +711,9 @@
     <comp lib="1" loc="(1710,1550)" name="AND Gate"/>
     <comp lib="1" loc="(1710,1710)" name="OR Gate"/>
     <comp lib="1" loc="(1710,1790)" name="OR Gate"/>
-    <comp lib="1" loc="(1810,1420)" name="AND Gate"/>
+    <comp lib="1" loc="(1810,1420)" name="AND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
     <comp lib="1" loc="(1850,1730)" name="AND Gate"/>
     <comp lib="1" loc="(1850,1800)" name="AND Gate"/>
     <comp lib="1" loc="(1960,1480)" name="OR Gate">
@@ -821,6 +834,9 @@
     <wire from="(330,460)" to="(700,460)"/>
     <wire from="(330,540)" to="(790,540)"/>
     <wire from="(330,620)" to="(660,620)"/>
+    <wire from="(330,680)" to="(520,680)"/>
+    <wire from="(520,1420)" to="(1760,1420)"/>
+    <wire from="(520,680)" to="(520,1420)"/>
     <wire from="(580,1950)" to="(2200,1950)"/>
     <wire from="(580,930)" to="(1050,930)"/>
     <wire from="(580,930)" to="(580,1950)"/>
