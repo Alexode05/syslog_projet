@@ -18,17 +18,17 @@
   <lib desc="#BFH-Praktika" name="9"/>
   <lib desc="#Input/Output-Extra" name="10"/>
   <lib desc="#Soc" name="11"/>
-  <lib desc="file#Music_Manager.circ" name="12"/>
-  <lib desc="file#stopwatch.circ" name="13"/>
-  <lib desc="file#horloge.circ" name="14"/>
+  <lib desc="file#input_manager.circ" name="12"/>
+  <lib desc="file#clock_manager.circ" name="13"/>
+  <lib desc="file#Music_Manager.circ" name="14"/>
   <lib desc="file#countdown.circ" name="15"/>
-  <lib desc="file#clock_manager.circ" name="16"/>
+  <lib desc="file#Sound_Manager.circ" name="16"/>
   <lib desc="file#J1_random_led_memories.circ" name="17"/>
-  <lib desc="file#FSM_main.circ" name="18"/>
-  <lib desc="file#display_manager.circ" name="19"/>
-  <lib desc="file#input_manager.circ" name="20"/>
-  <lib desc="file#Sound_Manager.circ" name="21"/>
-  <lib desc="file#alarm.circ" name="22"/>
+  <lib desc="file#display_manager.circ" name="18"/>
+  <lib desc="file#horloge.circ" name="19"/>
+  <lib desc="file#stopwatch.circ" name="20"/>
+  <lib desc="file#alarm.circ" name="21"/>
+  <lib desc="file#FSM_main.circ" name="22"/>
   <main name="main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -670,35 +670,35 @@
       <a name="size" val="30"/>
     </comp>
     <comp lib="1" loc="(970,1440)" name="OR Gate"/>
-    <comp lib="12" loc="(1380,1340)" name="Music_Manager">
+    <comp lib="12" loc="(420,210)" name="input_manager">
+      <a name="label" val="input_manager_1"/>
+    </comp>
+    <comp lib="13" loc="(400,580)" name="clock_manager">
+      <a name="label" val="clock_manager_1"/>
+    </comp>
+    <comp lib="14" loc="(1380,1340)" name="Music_Manager">
       <a name="label" val="Music_Manager_1"/>
-    </comp>
-    <comp lib="13" loc="(1700,820)" name="stopwatch">
-      <a name="label" val="stopwatch_1"/>
-    </comp>
-    <comp lib="14" loc="(1440,290)" name="Horloge">
-      <a name="label" val="Horloge_1"/>
     </comp>
     <comp lib="15" loc="(1700,960)" name="countdown">
       <a name="label" val="countdown_1"/>
     </comp>
-    <comp lib="16" loc="(400,580)" name="clock_manager">
-      <a name="label" val="clock_manager_1"/>
-    </comp>
     <comp lib="17" loc="(1420,1590)" name="J1_random_8bits_mem">
       <a name="label" val="J1_random_8bits_mem_1"/>
     </comp>
-    <comp lib="18" loc="(890,210)" name="FSM_Main">
-      <a name="label" val="FSM_Main_1"/>
-    </comp>
-    <comp lib="19" loc="(2250,530)" name="display_manager">
+    <comp lib="18" loc="(2250,530)" name="display_manager">
       <a name="label" val="display_manager_1"/>
     </comp>
-    <comp lib="20" loc="(420,210)" name="input_manager">
-      <a name="label" val="input_manager_1"/>
+    <comp lib="19" loc="(1440,290)" name="Horloge">
+      <a name="label" val="Horloge_1"/>
     </comp>
-    <comp lib="22" loc="(1700,480)" name="Alarm">
+    <comp lib="20" loc="(1700,820)" name="stopwatch">
+      <a name="label" val="stopwatch_1"/>
+    </comp>
+    <comp lib="21" loc="(1700,480)" name="Alarm">
       <a name="label" val="Alarm_1"/>
+    </comp>
+    <comp lib="22" loc="(890,210)" name="FSM_Main">
+      <a name="label" val="FSM_Main_1"/>
     </comp>
     <comp lib="4" loc="(1290,1030)" name="D Flip-Flop">
       <a name="appearance" val="logisim_evolution"/>
