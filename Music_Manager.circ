@@ -354,10 +354,9 @@
       <a name="addrWidth" val="5"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 5 4
-1 2 3 1 1 2 3 1
-3 4 5 5 3 4 5 5
-5 6 5 4 3 1 0 0
-5 6 5 4 3 1
+8 0 0 0 8 0 0 0
+8 0 8 5*0 8 0 0 0
+8 0 0 0 8 0 8
 </a>
       <a name="dataWidth" val="4"/>
     </comp>
@@ -414,9 +413,10 @@
       <a name="addrWidth" val="5"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 5 4
-4*3 4 4 4*5 4 4 3 3
-2 2 4*1 2 2 5*3 2 2
-2
+9 0 a 0 8 c 9 0
+5 0 8 0 c 9 a 0
+d a 9 0 c 8 5 0
+8 9 a 0 8
 </a>
       <a name="dataWidth" val="4"/>
     </comp>
@@ -491,8 +491,8 @@
       <a name="addrWidth" val="4"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 4 13
-0 12a9 10a0 ecf dfa c74 b18 92e
-954
+0 776 6a6 5ec 597 4fb 46f 3f3
+3bb 2f5 27d 9f6 352 237 1f9 2cb
 </a>
       <a name="dataWidth" val="13"/>
     </comp>

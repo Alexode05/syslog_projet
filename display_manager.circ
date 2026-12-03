@@ -1317,7 +1317,7 @@
       <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(380,220)" name="Constant">
-      <a name="value" val="0x4672657265204a61"/>
+      <a name="value" val="0x42697020636c6173"/>
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,240)" name="Constant">
@@ -1325,7 +1325,7 @@
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,260)" name="Constant">
-      <a name="value" val="0x4f64652061206c61"/>
+      <a name="value" val="0x5375706572204d61"/>
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,280)" name="Constant">
@@ -1333,7 +1333,7 @@
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,390)" name="Constant">
-      <a name="value" val="0x6371756573202020"/>
+      <a name="value" val="0x7369717565202020"/>
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,410)" name="Constant">
@@ -1341,7 +1341,7 @@
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,430)" name="Constant">
-      <a name="value" val="0x206a6f6965202020"/>
+      <a name="value" val="0x72696f2042726f73"/>
       <a name="width" val="64"/>
     </comp>
     <comp lib="0" loc="(380,450)" name="Constant">
