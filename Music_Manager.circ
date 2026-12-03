@@ -413,10 +413,10 @@
       <a name="addrWidth" val="5"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 5 4
-9 0 a 0 8 c 9 0
-5 0 8 0 c 9 a 0
-d a 9 0 c 8 5 0
-8 9 a 0 8
+9 0 9 0 9 0 8 9
+0 a 0 0 5 0 0 0
+9 0 9 0 9 0 8 9
+0 a 0 0 5
 </a>
       <a name="dataWidth" val="4"/>
     </comp>
